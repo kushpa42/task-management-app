@@ -1,0 +1,22 @@
+# Backend (.NET)
+bin/
+obj/
+*.user
+backend/app.db
+backend/app.db-shm
+backend/app.db-wal
+backend/app.e2e.db
+backend/app.e2e.db-shm
+backend/app.e2e.db-wal
+
+# Frontend (Node)
+node_modules/
+frontend/dist/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
